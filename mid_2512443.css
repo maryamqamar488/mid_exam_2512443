@@ -1,0 +1,19 @@
+body{
+    background-color: #ffebcd;
+}
+header{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+table{
+    background-color: #ffc0cb;
+    
+}
+th,td{
+    color: #7fffd4;
+    border: 2px solid #a52a2a;
+    padding: 10px;
+    margin: 0px;
+    border-radius: 7px;
+
+}
